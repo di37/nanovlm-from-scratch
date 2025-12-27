@@ -1,0 +1,6 @@
+{
+    "batch_size": 12,
+    "learning_rate": 3e-4,
+    "epochs": 10,
+    "temperature": 0.07
+}

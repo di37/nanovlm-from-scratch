@@ -1,0 +1,6 @@
+{
+    "img_size": 32,
+    "embed_dim": 64,
+    "num_heads": 4,
+    "context_window": 4
+}

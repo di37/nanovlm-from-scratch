@@ -1,0 +1,5 @@
+{
+    "colors": [ "red","green","blue","yellow","purple","orange", "pink", "brown", "gray" ],
+    "shapes": [ "square", "circle", "triangle" ],
+    "positions": [ "left","center","right", "top", "bottom", "top-left", "top-right", "bottom-left", "bottom-right" ]
+}
